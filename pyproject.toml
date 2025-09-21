@@ -1,0 +1,10 @@
+[tool]
+name = "demo"
+version = "0.1.0"
+description = "A simple demo AI project."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[dependencies]
+# Add your project dependencies here, for example:
+# requests = "^2.25.1"
